@@ -1,6 +1,6 @@
 {
-  "name": "FaceSeek notes",
-  "short_name": "FaceSeek",
+  "name": "FaceOnLive notes",
+  "short_name": "FaceOnLive",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
